@@ -140,6 +140,8 @@
   form .btn { inline-size: 100%; }
   input:user-invalid, select:user-invalid { border-color: var(--orange); }
   .print-only { display: none; }
+  .practice-msg { margin: 0; padding: .8rem 1rem; border-radius: 10px; border: 2px solid var(--teal); background: var(--surface-2); color: var(--ink); font-weight: 600; }
+  .practice-msg[hidden] { display: none; }
 
   footer { border-block-start: 1px solid var(--line); padding-block: 2rem; color: var(--muted); font-size: .88rem; }
   footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; }
@@ -340,30 +342,32 @@
         <p class="section-lead">Be first to reserve, get the launch-day price, and hear about test rides near you.</p>
         <p class="print-only"><strong>Sign up online:</strong> sundrift.example/pocket-2</p>
       </div>
-      <!-- FORM ENDPOINT: set action="" to your signup service before going live. -->
-      <form action="#signup" method="post" aria-describedby="form-note">
+      <!-- PRACTICE FORM: sends nothing. No action, no method, and no field names,
+           so even if script is off nothing leaves the browser. The script at the
+           end of the page stops the submit and shows the practice message. -->
+      <form id="signup-form" aria-describedby="form-note">
         <div class="row-2">
           <div class="field">
             <label for="fname">First name <span class="req" aria-hidden="true">*</span></label>
-            <input id="fname" name="first_name" type="text" autocomplete="given-name" required>
+            <input id="fname" type="text" autocomplete="given-name" required>
           </div>
           <div class="field">
             <label for="lname">Last name</label>
-            <input id="lname" name="last_name" type="text" autocomplete="family-name">
+            <input id="lname" type="text" autocomplete="family-name">
           </div>
         </div>
         <div class="field">
           <label for="email">Email <span class="req" aria-hidden="true">*</span></label>
-          <input id="email" name="email" type="email" autocomplete="email" inputmode="email" required>
+          <input id="email" type="email" autocomplete="email" inputmode="email" required>
         </div>
         <div class="row-2">
           <div class="field">
             <label for="country">Country</label>
-            <input id="country" name="country" type="text" autocomplete="country-name">
+            <input id="country" type="text" autocomplete="country-name">
           </div>
           <div class="field">
             <label for="model">Model I'm interested in</label>
-            <select id="model" name="model">
+            <select id="model">
               <option value="">Not sure yet</option>
               <option value="city">Pocket 2 City</option>
               <option value="pocket2">Pocket 2</option>
@@ -372,14 +376,15 @@
           </div>
         </div>
         <label class="check" for="consent">
-          <input id="consent" name="consent" type="checkbox" value="yes" required>
+          <input id="consent" type="checkbox" value="yes" required>
           <span>I agree that Sundrift Mobility may store my details and email me about the Pocket 2 launch. I can unsubscribe at any time. See the privacy notice. <span class="req" aria-hidden="true">*</span></span>
         </label>
         <label class="check" for="news">
-          <input id="news" name="newsletter" type="checkbox" value="yes">
+          <input id="news" type="checkbox" value="yes">
           <span>Also send me the occasional Sundrift newsletter (optional).</span>
         </label>
         <button class="btn btn-primary" type="submit">Join the launch list</button>
+        <p id="practice-msg" class="practice-msg" role="status" tabindex="-1" hidden>This is a practice page. Nothing was sent.</p>
         <p id="form-note" class="fine" style="margin:0"><span class="req" aria-hidden="true">*</span> Required. We never sell your data.</p>
       </form>
     </div>
@@ -392,5 +397,16 @@
     <span>Specifications and prices are pre-launch and may change.</span>
   </div>
 </footer>
+<script>
+  (function () {
+    var form = document.getElementById('signup-form');
+    var msg = document.getElementById('practice-msg');
+    form.addEventListener('submit', function (event) {
+      event.preventDefault();
+      msg.hidden = false;
+      msg.focus();
+    });
+  })();
+</script>
 </body>
 </html>
