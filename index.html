@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8"><meta name="MSRAI_Label_c3feb43e-95d4-42a1-ae97-85d136991a95_AI_Disclosure" content="Made with AI">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Sundrift Pocket 2: the folding e-bike that fits your commute. Specs, prices, FAQ and launch signup.">
+<title>Sundrift Pocket 2 | Folding e-bike by Sundrift Mobility</title>
+<style>
+  :root {
+    --bg: #fbf8f3; --surface: #ffffff; --surface-2: #f2ede5; --ink: #17212b; --muted: #55606b;
+    --line: #e2dbd0; --teal: #0e7c7b; --teal-ink: #ffffff; --orange: #e8692a; --orange-soft: #fde7da;
+    --slot-a: #ffd9b3; --slot-b: #f6a56b; --slot-c: #0e7c7b; --focus: #e8692a;
+    --radius: 14px; --shadow: 0 10px 30px rgb(23 33 43 / .08);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0f1519; --surface: #172026; --surface-2: #1e2a31; --ink: #eef2f3; --muted: #a6b3ba;
+      --line: #2c3a42; --teal: #3fc1bd; --teal-ink: #062221; --orange: #ff8a4c; --orange-soft: #3a2418;
+      --slot-a: #3a2a24; --slot-b: #7a3d22; --slot-c: #134746; --focus: #ff8a4c;
+      --shadow: 0 10px 30px rgb(0 0 0 / .35);
+    }
+  }
+  /* Manual theme switch (no script): flips whichever theme the device prefers */
+  :root:has(#theme-switch:checked) {
+    --bg: #0f1519; --surface: #172026; --surface-2: #1e2a31; --ink: #eef2f3; --muted: #a6b3ba;
+    --line: #2c3a42; --teal: #3fc1bd; --teal-ink: #062221; --orange: #ff8a4c; --orange-soft: #3a2418;
+    --slot-a: #3a2a24; --slot-b: #7a3d22; --slot-c: #134746; --focus: #ff8a4c;
+    --shadow: 0 10px 30px rgb(0 0 0 / .35);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:has(#theme-switch:checked) {
+      --bg: #fbf8f3; --surface: #ffffff; --surface-2: #f2ede5; --ink: #17212b; --muted: #55606b;
+      --line: #e2dbd0; --teal: #0e7c7b; --teal-ink: #ffffff; --orange: #e8692a; --orange-soft: #fde7da;
+      --slot-a: #ffd9b3; --slot-b: #f6a56b; --slot-c: #0e7c7b; --focus: #e8692a;
+      --shadow: 0 10px 30px rgb(23 33 43 / .08);
+    }
+  }
+
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  a { color: var(--teal); }
+  :focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+  .wrap { inline-size: min(1120px, 100% - 2.5rem); margin-inline: auto; }
+  .skip { position: absolute; inset-inline-start: -999px; }
+  .skip:focus { inset-inline-start: 1rem; inset-block-start: 1rem; background: var(--surface); padding: .5rem 1rem; z-index: 10; }
+
+  /* Header */
+  header.top { position: sticky; inset-block-start: 0; z-index: 5; background: color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter: blur(8px); border-block-end: 1px solid var(--line); }
+  .top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: .75rem; }
+  .brand { font-weight: 800; letter-spacing: -.01em; text-decoration: none; color: var(--ink); display: flex; align-items: center; gap: .5rem; }
+  .brand-mark { inline-size: 1.6rem; block-size: 1.6rem; border-radius: 50%; background: conic-gradient(var(--teal) 0 50%, var(--orange) 50% 100%); }
+  nav ul { list-style: none; display: flex; gap: 1.25rem; margin: 0; padding: 0; }
+  nav a { color: var(--muted); text-decoration: none; font-weight: 600; font-size: .95rem; }
+  nav a:hover { color: var(--ink); }
+  .theme-toggle { display: inline-flex; align-items: center; gap: .4rem; cursor: pointer; font-size: .85rem; font-weight: 600; color: var(--muted); border: 1px solid var(--line); border-radius: 999px; padding: .35rem .75rem; background: var(--surface); }
+  #theme-switch { position: absolute; opacity: 0; inline-size: 1px; block-size: 1px; }
+  #theme-switch:focus-visible + .wrap .theme-toggle { outline: 3px solid var(--focus); outline-offset: 2px; }
+
+  /* Hero */
+  .hero { padding-block: 3.5rem 3rem; }
+  .hero-grid { display: grid; grid-template-columns: 1.05fr 1fr; gap: 2.5rem; align-items: center; }
+  .eyebrow { display: inline-block; font-size: .8rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--orange); background: var(--orange-soft); padding: .3rem .7rem; border-radius: 999px; }
+  h1 { font-size: clamp(2.3rem, 5.5vw, 4rem); line-height: 1.05; letter-spacing: -.03em; margin: 1rem 0 .75rem; }
+  h1 .accent { color: var(--teal); }
+  .lead { font-size: 1.15rem; color: var(--muted); max-inline-size: 34rem; margin: 0 0 1.5rem; }
+  .cta-row { display: flex; flex-wrap: wrap; gap: .75rem; }
+  .btn { display: inline-block; font-weight: 700; text-decoration: none; padding: .85rem 1.4rem; border-radius: 999px; border: 2px solid transparent; font-size: 1rem; cursor: pointer; }
+  .btn-primary { background: var(--orange); color: #fff; }
+  .btn-primary:hover { filter: brightness(1.05); }
+  .btn-ghost { border-color: var(--line); color: var(--ink); background: var(--surface); }
+  .hero-facts { display: flex; flex-wrap: wrap; gap: 1.5rem; margin: 2rem 0 0; padding: 0; list-style: none; }
+  .hero-facts strong { display: block; font-size: 1.5rem; color: var(--ink); }
+  .hero-facts span { color: var(--muted); font-size: .9rem; }
+
+  /* ===== IMAGE SLOT ===== */
+  .image-slot {
+    position: relative; aspect-ratio: 4 / 3; border-radius: var(--radius); overflow: hidden;
+    border: 3px dashed var(--orange);
+    background:
+      radial-gradient(circle at 70% 78%, color-mix(in srgb, var(--slot-a) 95%, white) 0 9%, transparent 30%),
+      linear-gradient(to bottom, var(--slot-a), var(--slot-b) 62%, var(--slot-c) 62.5%, var(--slot-c));
+    display: grid; place-items: center; text-align: center; padding: 1.5rem; box-shadow: var(--shadow);
+  }
+  .image-slot .slot-label { background: color-mix(in srgb, var(--surface) 92%, transparent); color: var(--ink); border-radius: 10px; padding: 1rem 1.25rem; max-inline-size: 26rem; font-size: .9rem; }
+  .image-slot .slot-label b { display: block; font-size: 1rem; letter-spacing: .06em; color: var(--orange); margin-block-end: .35rem; }
+  .image-slot code { font-size: .8rem; color: var(--muted); }
+
+  /* Sections */
+  section { padding-block: 3.5rem; }
+  section.alt { background: var(--surface-2); }
+  h2 { font-size: clamp(1.7rem, 3.5vw, 2.4rem); letter-spacing: -.02em; margin: 0 0 .5rem; }
+  .section-lead { color: var(--muted); margin: 0 0 2rem; max-inline-size: 40rem; }
+
+  /* Specs */
+  .table-scroll { overflow-x: auto; border-radius: var(--radius); border: 1px solid var(--line); background: var(--surface); }
+  table { inline-size: 100%; border-collapse: collapse; font-size: .98rem; }
+  caption { text-align: start; padding: .9rem 1.1rem; font-weight: 700; color: var(--muted); border-block-end: 1px solid var(--line); }
+  th, td { text-align: start; padding: .8rem 1.1rem; border-block-end: 1px solid var(--line); vertical-align: top; }
+  tbody tr:last-child th, tbody tr:last-child td { border-block-end: 0; }
+  tbody th { inline-size: 38%; font-weight: 600; color: var(--muted); }
+  tbody tr:nth-child(even) { background: color-mix(in srgb, var(--surface-2) 55%, transparent); }
+
+  /* Pricing */
+  .prices { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
+  .price-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.6rem; display: flex; flex-direction: column; gap: .75rem; box-shadow: var(--shadow); }
+  .price-card.featured { border: 2px solid var(--teal); position: relative; }
+  .badge { position: absolute; inset-block-start: -.8rem; inset-inline-start: 1.4rem; background: var(--teal); color: var(--teal-ink); font-size: .75rem; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; padding: .25rem .7rem; border-radius: 999px; }
+  .price-card h3 { margin: 0; font-size: 1.25rem; }
+  .price { font-size: 2.4rem; font-weight: 800; letter-spacing: -.02em; line-height: 1; }
+  .price small { font-size: .95rem; font-weight: 600; color: var(--muted); }
+  .price-card ul { margin: 0; padding-inline-start: 1.1rem; color: var(--muted); flex: 1; }
+  .price-card li { margin-block: .3rem; }
+  .price-card .btn { text-align: center; }
+  .fine { font-size: .85rem; color: var(--muted); margin-block-start: 1.25rem; }
+
+  /* FAQ */
+  .faq { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem 2rem; margin: 0; }
+  .faq div { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.1rem 1.25rem; break-inside: avoid; }
+  .faq dt { font-weight: 700; margin-block-end: .35rem; }
+  .faq dd { margin: 0; color: var(--muted); }
+
+  /* Signup */
+  .signup { display: grid; grid-template-columns: 1fr 1.1fr; gap: 2.5rem; align-items: start; }
+  form { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.6rem; box-shadow: var(--shadow); display: grid; gap: 1rem; }
+  .field { display: grid; gap: .35rem; }
+  label { font-weight: 600; font-size: .95rem; }
+  input[type=text], input[type=email], select {
+    font: inherit; color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: .75rem .85rem; inline-size: 100%; min-block-size: 48px;
+  }
+  .row-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+  .check { display: grid; grid-template-columns: auto 1fr; gap: .65rem; align-items: start; font-weight: 400; font-size: .92rem; color: var(--muted); }
+  .check input { inline-size: 1.25rem; block-size: 1.25rem; margin-block-start: .15rem; accent-color: var(--teal); }
+  .req { color: var(--orange); font-weight: 700; }
+  form .btn { inline-size: 100%; }
+  input:user-invalid, select:user-invalid { border-color: var(--orange); }
+  .print-only { display: none; }
+
+  footer { border-block-start: 1px solid var(--line); padding-block: 2rem; color: var(--muted); font-size: .88rem; }
+  footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; }
+
+  /* Phone & tablet */
+  @media (max-width: 900px) {
+    .hero-grid, .signup { grid-template-columns: 1fr; }
+    .prices { grid-template-columns: 1fr; max-inline-size: 30rem; margin-inline: auto; }
+    .faq { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 640px) {
+    nav { display: none; }
+    .hero { padding-block: 2rem; }
+    section { padding-block: 2.5rem; }
+    .row-2 { grid-template-columns: 1fr; }
+    .btn { inline-size: 100%; text-align: center; }
+    tbody th { inline-size: 45%; }
+    th, td { padding: .7rem .8rem; }
+  }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+  /* Print: light colours, no navigation or form controls, sections kept together */
+  @media print {
+    :root, :root:has(#theme-switch:checked) {
+      --bg: #fff; --surface: #fff; --surface-2: #fff; --ink: #000; --muted: #333; --line: #bbb;
+      --teal: #0e5f5e; --orange: #b24a14; --orange-soft: #fff; --shadow: none;
+      --slot-a: #fff; --slot-b: #fff; --slot-c: #fff;
+    }
+    @page { margin: 16mm; }
+    body { font-size: 11pt; }
+    header.top, .theme-toggle, .cta-row, .price-card .btn, form, .skip { display: none !important; }
+    .print-only { display: block; }
+    .hero { padding-block: 0 1rem; }
+    .hero-grid { grid-template-columns: 1.3fr 1fr; gap: 1.5rem; }
+    .image-slot { box-shadow: none; aspect-ratio: 4 / 3; }
+    section { padding-block: 1rem; break-inside: auto; }
+    h2 { break-after: avoid; }
+    .prices { grid-template-columns: repeat(3, 1fr); max-inline-size: none; }
+    .price-card, .faq div, tr { break-inside: avoid; }
+    .faq { grid-template-columns: 1fr 1fr; }
+    .table-scroll { overflow: visible; }
+    a { color: inherit; text-decoration: none; }
+    .signup { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<input type="checkbox" id="theme-switch" aria-label="Switch between light and dark theme">
+<div class="wrap" style="display:contents">
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"></span>Sundrift Mobility</a>
+    <nav aria-label="Page sections">
+      <ul>
+        <li><a href="#specs">Specs</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#signup">Sign up</a></li>
+      </ul>
+    </nav>
+    <label class="theme-toggle" for="theme-switch"><span aria-hidden="true">◐</span> Theme</label>
+  </div>
+</header>
+</div>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Launching spring 2027</span>
+        <h1 id="hero-title">Sundrift Pocket 2.<br><span class="accent">Folds in 10 seconds.</span></h1>
+        <p class="lead">A 15.8 kg folding e-bike built for the train-and-ride commute. Up to 70 km of assist, a removable battery and a fold small enough for the luggage rack.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#signup">Get launch access</a>
+          <a class="btn btn-ghost" href="#specs">See the specs</a>
+        </div>
+        <ul class="hero-facts">
+          <li><strong>15.8 kg</strong><span>total weight</span></li>
+          <li><strong>70 km</strong><span>max assisted range</span></li>
+          <li><strong>10 s</strong><span>to fold</span></li>
+        </ul>
+      </div>
+
+      <!-- ================= IMAGE SLOT: HERO PHOTO =================
+           Replace this whole <div class="image-slot"> with:
+           <img src="data:image/jpeg;base64,..." alt="Sundrift Pocket 2, folded, on a train platform at sunrise"
+                style="inline-size:100%;block-size:auto;border-radius:14px;aspect-ratio:4/3;object-fit:cover">
+           Brief: photorealistic folded teal-and-orange e-bike on a train platform at sunrise.
+           Size: 1600 x 1200 px (4:3), JPEG, under ~400 KB so the file stays portable.
+           ========================================================== -->
+      <div class="image-slot" role="img" aria-label="Image placeholder: hero photo of the folded Sundrift Pocket 2 on a train platform at sunrise">
+        <div class="slot-label">
+          <b>IMAGE SLOT · HERO PHOTO</b>
+          Photorealistic folded teal-and-orange e-bike on a train platform at sunrise.<br>
+          <code>1600 × 1200 px · 4:3 · JPEG</code>
+        </div>
+      </div>
+      <!-- ================= END IMAGE SLOT ================= -->
+    </div>
+  </section>
+
+  <section class="alt" id="specs" aria-labelledby="specs-title">
+    <div class="wrap">
+      <h2 id="specs-title">Specifications</h2>
+      <p class="section-lead">Everything you need to know before you fold it under a seat.</p>
+      <div class="table-scroll">
+        <table>
+          <caption>Sundrift Pocket 2: pre-launch specifications</caption>
+          <tbody>
+            <tr><th scope="row">Weight (with battery)</th><td>15.8 kg</td></tr>
+            <tr><th scope="row">Folded size</th><td>64 × 58 × 30 cm</td></tr>
+            <tr><th scope="row">Fold time</th><td>About 10 seconds, three hinges</td></tr>
+            <tr><th scope="row">Motor</th><td>250 W rear hub, 45 Nm torque</td></tr>
+            <tr><th scope="row">Assisted speed</th><td>Up to 25 km/h (EU pedelec limit)</td></tr>
+            <tr><th scope="row">Battery</th><td>36 V, 374 Wh, removable, lockable</td></tr>
+            <tr><th scope="row">Range</th><td>40–70 km depending on assist level and terrain</td></tr>
+            <tr><th scope="row">Charge time</th><td>3.5 hours (0–100%) · 2 hours to 80%</td></tr>
+            <tr><th scope="row">Gears</th><td>3-speed internal hub</td></tr>
+            <tr><th scope="row">Brakes</th><td>Hydraulic disc, 160 mm rotors</td></tr>
+            <tr><th scope="row">Wheels</th><td>16 inch, puncture-resistant tyres</td></tr>
+            <tr><th scope="row">Lights</th><td>Integrated front and rear LED, battery powered</td></tr>
+            <tr><th scope="row">Max rider weight</th><td>110 kg</td></tr>
+            <tr><th scope="row">Rider height</th><td>150–195 cm</td></tr>
+            <tr><th scope="row">Water resistance</th><td>IPX5</td></tr>
+            <tr><th scope="row">Colours</th><td>Lagoon Teal with Ember Orange, Graphite with Ember Orange</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing" aria-labelledby="pricing-title">
+    <div class="wrap">
+      <h2 id="pricing-title">Pick your Pocket</h2>
+      <p class="section-lead">Same folding frame across all three. Choose the range and extras you need.</p>
+      <div class="prices">
+        <article class="price-card" aria-labelledby="p1">
+          <h3 id="p1">Pocket 2 City</h3>
+          <p class="price">$1,490 <small>USD</small></p>
+          <ul>
+            <li>280 Wh battery, up to 50 km</li>
+            <li>Single-speed belt drive</li>
+            <li>Mechanical disc brakes</li>
+            <li>2-year warranty</li>
+          </ul>
+          <a class="btn btn-ghost" href="#signup">Reserve City</a>
+        </article>
+        <article class="price-card featured" aria-labelledby="p2">
+          <span class="badge">Most popular</span>
+          <h3 id="p2">Pocket 2</h3>
+          <p class="price">$1,890 <small>USD</small></p>
+          <ul>
+            <li>374 Wh battery, up to 70 km</li>
+            <li>3-speed internal hub</li>
+            <li>Hydraulic disc brakes</li>
+            <li>Integrated lights and rack mount</li>
+            <li>3-year warranty</li>
+          </ul>
+          <a class="btn btn-primary" href="#signup">Reserve Pocket 2</a>
+        </article>
+        <article class="price-card" aria-labelledby="p3">
+          <h3 id="p3">Pocket 2 Commuter+</h3>
+          <p class="price">$2,290 <small>USD</small></p>
+          <ul>
+            <li>Everything in Pocket 2</li>
+            <li>Second 374 Wh battery (140 km total)</li>
+            <li>Carry bag and fold-strap</li>
+            <li>GPS tracker and app lock</li>
+            <li>3-year warranty plus first service free</li>
+          </ul>
+          <a class="btn btn-ghost" href="#signup">Reserve Commuter+</a>
+        </article>
+      </div>
+      <p class="fine">Launch prices before local taxes and delivery. A refundable $50 deposit holds your place in the first production run.</p>
+    </div>
+  </section>
+
+  <section class="alt" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <h2 id="faq-title">Frequently asked questions</h2>
+      <p class="section-lead">Still wondering? These are the questions we hear most.</p>
+      <dl class="faq">
+        <div><dt>When does the Pocket 2 ship?</dt><dd>First deliveries are planned for spring 2027. People on the launch list are offered reservations first, in signup order.</dd></div>
+        <div><dt>Can I take it on trains and buses?</dt><dd>Folded, it is the size of a large suitcase, so most rail operators treat it as luggage. Check your local operator's rules before you travel.</dd></div>
+        <div><dt>Is the deposit refundable?</dt><dd>Yes. You can cancel any time before your bike ships and the $50 deposit is refunded in full to your original payment method.</dd></div>
+        <div><dt>How long does the battery last?</dt><dd>The battery keeps at least 80% of its capacity after 800 full charge cycles. Replacement batteries are sold separately.</dd></div>
+        <div><dt>Can I ride it in the rain?</dt><dd>Yes. The motor, battery and display are rated IPX5 against splashing water. Do not submerge it or clean it with a pressure washer.</dd></div>
+        <div><dt>What if I own the original Pocket?</dt><dd>Pocket owners get $150 off any Pocket 2 model. Enter your frame number when you reserve.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section id="signup" aria-labelledby="signup-title">
+    <div class="wrap signup">
+      <div>
+        <h2 id="signup-title">Join the launch list</h2>
+        <p class="section-lead">Be first to reserve, get the launch-day price, and hear about test rides near you.</p>
+        <p class="print-only"><strong>Sign up online:</strong> sundrift.example/pocket-2</p>
+      </div>
+      <!-- FORM ENDPOINT: set action="" to your signup service before going live. -->
+      <form action="#signup" method="post" aria-describedby="form-note">
+        <div class="row-2">
+          <div class="field">
+            <label for="fname">First name <span class="req" aria-hidden="true">*</span></label>
+            <input id="fname" name="first_name" type="text" autocomplete="given-name" required>
+          </div>
+          <div class="field">
+            <label for="lname">Last name</label>
+            <input id="lname" name="last_name" type="text" autocomplete="family-name">
+          </div>
+        </div>
+        <div class="field">
+          <label for="email">Email <span class="req" aria-hidden="true">*</span></label>
+          <input id="email" name="email" type="email" autocomplete="email" inputmode="email" required>
+        </div>
+        <div class="row-2">
+          <div class="field">
+            <label for="country">Country</label>
+            <input id="country" name="country" type="text" autocomplete="country-name">
+          </div>
+          <div class="field">
+            <label for="model">Model I'm interested in</label>
+            <select id="model" name="model">
+              <option value="">Not sure yet</option>
+              <option value="city">Pocket 2 City</option>
+              <option value="pocket2">Pocket 2</option>
+              <option value="commuter">Pocket 2 Commuter+</option>
+            </select>
+          </div>
+        </div>
+        <label class="check" for="consent">
+          <input id="consent" name="consent" type="checkbox" value="yes" required>
+          <span>I agree that Sundrift Mobility may store my details and email me about the Pocket 2 launch. I can unsubscribe at any time. See the privacy notice. <span class="req" aria-hidden="true">*</span></span>
+        </label>
+        <label class="check" for="news">
+          <input id="news" name="newsletter" type="checkbox" value="yes">
+          <span>Also send me the occasional Sundrift newsletter (optional).</span>
+        </label>
+        <button class="btn btn-primary" type="submit">Join the launch list</button>
+        <p id="form-note" class="fine" style="margin:0"><span class="req" aria-hidden="true">*</span> Required. We never sell your data.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Sundrift Mobility. Sundrift Pocket 2 is a fictional product.</span>
+    <span>Specifications and prices are pre-launch and may change.</span>
+  </div>
+</footer>
+</body>
+</html>
